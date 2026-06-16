@@ -1,0 +1,13 @@
+{"t": 1780972429, "rps": 29, "tops": 0, "eps": 0, "tps": 29, "respTimeSum": 0.1077, "avgRespTime": 0.0037, "total": {"send": 29, "recv": 29, "0-100ms": 29}}
+{"t": 1780972430, "rps": 29, "tops": 0, "eps": 0, "tps": 29, "respTimeSum": 0.1137, "avgRespTime": 0.0039, "total": {"send": 58, "recv": 58, "0-100ms": 58}}
+{"t": 1780972431, "rps": 30, "tops": 0, "eps": 0, "tps": 30, "respTimeSum": 0.1712, "avgRespTime": 0.0057, "total": {"send": 88, "recv": 88, "0-100ms": 88}}
+{"t": 1780972432, "rps": 30, "tops": 0, "eps": 0, "tps": 30, "respTimeSum": 0.127, "avgRespTime": 0.0042, "total": {"send": 118, "recv": 118, "0-100ms": 118}}
+{"t": 1780972433, "rps": 30, "tops": 0, "eps": 0, "tps": 30, "respTimeSum": 0.1561, "avgRespTime": 0.0052, "total": {"send": 148, "recv": 148, "0-100ms": 148}}
+{"t": 1780972434, "rps": 23, "tops": 0, "eps": 0, "tps": 22, "respTimeSum": 0.1269, "avgRespTime": 0.0058, "total": {"send": 171, "recv": 170, "0-100ms": 170}}
+{"t": 1780972435, "rps": 33, "tops": 0, "eps": 0, "tps": 34, "respTimeSum": 0.1468, "avgRespTime": 0.0043, "total": {"send": 204, "recv": 204, "0-100ms": 204}}
+{"t": 1780972436, "rps": 25, "tops": 0, "eps": 0, "tps": 24, "respTimeSum": 0.1273, "avgRespTime": 0.0053, "total": {"send": 229, "recv": 228, "0-100ms": 228}}
+{"t": 1780972437, "rps": 32, "tops": 0, "eps": 0, "tps": 33, "respTimeSum": 0.1392, "avgRespTime": 0.0042, "total": {"send": 261, "recv": 261, "0-100ms": 261}}
+{"t": 1780972438, "rps": 11, "tops": 0, "eps": 0, "tps": 10, "respTimeSum": 0.0393, "avgRespTime": 0.0039, "total": {"send": 272, "recv": 271, "0-100ms": 271}}
+{"t": 1780972439, "rps": 26, "tops": 0, "eps": 0, "tps": 27, "respTimeSum": 0.2914, "avgRespTime": 0.0108, "total": {"send": 298, "recv": 298, "0-100ms": 297, "100-500ms": 1}}
+{"t": 1780972440, "rps": 1, "tops": 0, "eps": 0, "tps": 1, "respTimeSum": 0.0041, "avgRespTime": 0.0041, "total": {"send": 299, "recv": 299, "0-100ms": 298, "100-500ms": 1}}
+{"t": 1780972441, "rps": 1, "tops": 0, "eps": 0, "tps": 1, "respTimeSum": 0.0032, "avgRespTime": 0.0032, "total": {"send": 300, "recv": 300, "0-100ms": 299, "100-500ms": 1}}

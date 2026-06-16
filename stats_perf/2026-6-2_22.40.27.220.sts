@@ -1,0 +1,15 @@
+{"t": 1780411227, "rps": 14, "tops": 0, "eps": 0, "tps": 14, "respTimeSum": 0.3554, "avgRespTime": 0.0254, "total": {"send": 14, "recv": 14, "0-100ms": 13, "100-500ms": 1}}
+{"t": 1780411228, "rps": 17, "tops": 0, "eps": 0, "tps": 17, "respTimeSum": 0.3694, "avgRespTime": 0.0217, "total": {"send": 31, "recv": 31, "0-100ms": 29, "100-500ms": 2}}
+{"t": 1780411229, "rps": 67, "tops": 0, "eps": 0, "tps": 65, "respTimeSum": 1.4863, "avgRespTime": 0.0229, "total": {"send": 98, "recv": 96, "0-100ms": 92, "100-500ms": 4}}
+{"t": 1780411230, "rps": 93, "tops": 0, "eps": 0, "tps": 94, "respTimeSum": 1.7938, "avgRespTime": 0.0191, "total": {"send": 191, "recv": 190, "0-100ms": 185, "100-500ms": 5}}
+{"t": 1780411231, "rps": 62, "tops": 0, "eps": 0, "tps": 62, "respTimeSum": 1.1562, "avgRespTime": 0.0186, "total": {"send": 253, "recv": 252, "0-100ms": 247, "100-500ms": 5}}
+{"t": 1780411232, "rps": 57, "tops": 0, "eps": 0, "tps": 57, "respTimeSum": 1.4439, "avgRespTime": 0.0253, "total": {"send": 310, "recv": 309, "0-100ms": 302, "100-500ms": 7}}
+{"t": 1780411233, "rps": 41, "tops": 0, "eps": 0, "tps": 40, "respTimeSum": 1.383, "avgRespTime": 0.0346, "total": {"send": 351, "recv": 349, "0-100ms": 338, "100-500ms": 11}}
+{"t": 1780411234, "rps": 58, "tops": 0, "eps": 0, "tps": 59, "respTimeSum": 1.5458, "avgRespTime": 0.0262, "total": {"send": 409, "recv": 408, "0-100ms": 395, "100-500ms": 13}}
+{"t": 1780411235, "rps": 63, "tops": 0, "eps": 0, "tps": 61, "respTimeSum": 1.3567, "avgRespTime": 0.0222, "total": {"send": 472, "recv": 469, "0-100ms": 456, "100-500ms": 13}}
+{"t": 1780411236, "rps": 65, "tops": 0, "eps": 0, "tps": 67, "respTimeSum": 1.6313, "avgRespTime": 0.0243, "total": {"send": 537, "recv": 536, "0-100ms": 522, "100-500ms": 14}}
+{"t": 1780411237, "rps": 40, "tops": 0, "eps": 0, "tps": 40, "respTimeSum": 1.0551, "avgRespTime": 0.0264, "total": {"send": 577, "recv": 576, "0-100ms": 560, "100-500ms": 16}}
+{"t": 1780411238, "rps": 37, "tops": 0, "eps": 0, "tps": 37, "respTimeSum": 0.8827, "avgRespTime": 0.0239, "total": {"send": 614, "recv": 613, "0-100ms": 596, "100-500ms": 17}}
+{"t": 1780411239, "rps": 4, "tops": 0, "eps": 0, "tps": 5, "respTimeSum": 0.1359, "avgRespTime": 0.0272, "total": {"send": 618, "recv": 618, "0-100ms": 601, "100-500ms": 17}}
+{"t": 1780411240, "rps": 1, "tops": 0, "eps": 0, "tps": 1, "respTimeSum": 0.0015, "avgRespTime": 0.0015, "total": {"send": 619, "recv": 619, "0-100ms": 602, "100-500ms": 17}}
+{"t": 1780411242, "rps": 1, "tops": 0, "eps": 0, "tps": 1, "respTimeSum": 0.0, "avgRespTime": 0.0, "total": {"send": 620, "recv": 620, "0-100ms": 603, "100-500ms": 17}}
